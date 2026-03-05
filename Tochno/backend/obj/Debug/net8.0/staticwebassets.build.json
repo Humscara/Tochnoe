@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "toTsnoOLpW1UXSWUhWm7zyEOgETRyZlcRE3q0pF3afc=",
+  "Source": "TaskFlow",
+  "BasePath": "_content/TaskFlow",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "TaskFlow\\wwwroot",
+      "Source": "TaskFlow",
+      "ContentRoot": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\",
+      "BasePath": "_content/TaskFlow",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\css\\styles.css",
+      "SourceId": "TaskFlow",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\",
+      "BasePath": "_content/TaskFlow",
+      "RelativePath": "css/styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\index.html",
+      "SourceId": "TaskFlow",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\",
+      "BasePath": "_content/TaskFlow",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\js\\app.js",
+      "SourceId": "TaskFlow",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ilya\\Desktop\\csproj\\backend\\wwwroot\\",
+      "BasePath": "_content/TaskFlow",
+      "RelativePath": "js/app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\app.js"
+    }
+  ]
+}

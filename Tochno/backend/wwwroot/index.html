@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Умный планировщик задач</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <div class="calendar-section">
+                <h3>Календарь</h3>
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <button class="calendar-nav" id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                        <h4 id="currentMonthYear"></h4>
+                        <button class="calendar-nav" id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="calendar-weekdays">
+                        <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div>
+                    </div>
+                    <div class="calendar-days" id="calendarDays"></div>
+                </div>
+            </div>
+
+            <div class="filters-section">
+                <h3>Фильтры</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-list"></i> Все
+                    </button>
+                    <button class="filter-btn" data-filter="active">
+                        <i class="fas fa-play"></i> Активные
+                    </button>
+                    <button class="filter-btn" data-filter="pending">
+                        <i class="fas fa-exclamation-triangle"></i> Просроченные
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        <i class="fas fa-check-circle"></i> Выполненные
+                    </button>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h3>Статистика</h3>
+                <div class="stats-card">
+                    <div class="stat-item">
+                        <span class="stat-label">Всего задач:</span>
+                        <span class="stat-value" id="totalTasks">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Выполнено:</span>
+                        <span class="stat-value" id="completedTasks">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Активно:</span>
+                        <span class="stat-value" id="activeTasks">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Просрочено:</span>
+                        <span class="stat-value" id="pendingTasks">0</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="header">
+                <h1 id="selectedDateDisplay">Сегодня, 1 января 2024</h1>
+                <div class="user-info">
+                    <i class="fas fa-bell"></i>
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+
+            <div class="add-task-container">
+                <input type="text" id="taskTitle" placeholder="Что нужно сделать?" class="task-input">
+                <button id="addTaskBtn" class="add-btn">
+                    <i class="fas fa-plus"></i> Добавить задачу
+                </button>
+            </div>
+
+            <div class="tasks-container">
+                <div class="tasks-header">
+                    <h3>Задачи на <span id="selectedDateLabel"></span></h3>
+                    <span class="tasks-count" id="tasksCount">0 задач</span>
+                </div>
+
+                <div class="tasks-list" id="tasksList">
+                </div>
+
+                <div class="empty-state" id="emptyState" style="display: none;">
+                    <i class="fas fa-clipboard-list"></i>
+                    <p>Нет задач на выбранную дату</p>
+                    <small>Добавьте новую задачу, чтобы начать</small>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <template id="taskTemplate">
+        <div class="task-item" data-task-id="">
+            <div class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-checkbox" id="task-checkbox">
+                <label for="task-checkbox" class="checkbox-label">
+                    <i class="fas fa-check"></i>
+                </label>
+            </div>
+            <div class="task-content">
+                <span class="task-title"></span>
+                <span class="task-status-badge"></span>
+            </div>
+            <div class="task-actions">
+                <button class="delete-btn" title="Удалить задачу">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+        </div>
+    </template>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
